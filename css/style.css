@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+}
+
+section {
+    margin: 20px;
+}
+
+div {
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 10px;
+}
